@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador - Cafetín Central</title>
+    <link rel="stylesheet" href="/assets/CSS/administrador.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Panel Administrativo</h1>
+        <div class="user-info">Admin: <strong>admin_root</strong></div>
+    </header>
+
+    <main class="contenedor-admin">
+        
+        <section class="card-admin">
+            <h2>Cargar Nuevo Producto</h2>
+            <p><small style="color: #666;">El sistema detectará la imagen automáticamente (Arepa, Jugo, Café, etc.)</small></p>
+            <form id="form-producto" class="form-carga">
+                <div class="input-group">
+                    <label>Nombre del Producto</label>
+                    <input type="text" id="nombre-p" placeholder="Ej. Arepa con Queso" required>
+                </div>
+                <div class="input-group">
+                    <label>Precio de Venta ($)</label>
+                    <input type="number" id="precio-p" step="0.01" placeholder="0.00" required>
+                </div>
+                <button type="button" class="btn-guardar" onclick="guardarProducto()">AGREGAR AL INVENTARIO</button>
+            </form>
+        </section>
+
+        <section class="card-admin">
+            <h2>Productos en Pantalla</h2>
+            <div id="lista-gestion" class="lista-gestion">
+                </div>
+        </section>
+
+    </main>
+
+    <div class="footer-admin" style="text-align: center; padding: 20px;">
+        <a href="/paginas/Index_login.html" class="btn-salir" style="text-decoration: none; color: #003057; font-weight: bold;">Cerrar Sesión</a>
+    </div>
+
+    <script src="/assets/JS/administrador.js"></script>
+</body>
+</html>

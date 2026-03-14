@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetín Central UCV</title>
+    <!-- CSS principal del estilo -->
+    <link rel="stylesheet" href="../assets/CSS/estilo_menu.css">
+</head>
+<body>
+    <!-- carrito flotante -->
+    <div class="carrito-flotante" onclick="abrirCarrito()">
+         Mi Carrito <span class="contador-carrito" id="contadorCarrito">0</span>
+    </div>
+
+    <!-- aqui la ventana del carrito -->
+    <div id="modalCarrito" class="modal-carrito">
+        <div class="modal-contenido">
+            <h2> Carrito de Compras</h2>
+            <div id="listaCarrito"></div>
+            <div class="subtotal" id="subtotalCarrito">Total: $0.00</div>
+            <button class="btn-cerrar" onclick="cerrarCarrito()">Seguir Comprando</button>
+            <button class="btn-pagar" onclick="pagar()">Pagar</button>
+        </div>
+    </div>
+
+    <!-- el encabezado -->
+    <header>
+        <div class="menu container">
+            <img src="/assets/images/Log.svg" class="logo" alt="Logo">
+            
+            <input type="checkbox" id="menu">
+            <label for="menu">☰ Menú</label>
+            
+            <ul>
+                <li><a href="#" onclick="mostrarInicio()">Inicio</a></li>
+                <li><a href="#" onclick="mostrarProductos()">Productos</a></li>
+                <li><a href="#" onclick="mostrarHistorial()">Historial</a></li>
+                <li><a href="paginas/Index_login.html">Salir</a></li>
+            </ul>
+        </div>
+
+        <!-- aqui los puntos de lealtad bro -->
+        <div class="container">
+            <div class="puntos-lealtad">
+                 Tienes 150 puntos 
+            </div>
+        </div>
+    </header>
+
+    <!-- aqui el apartado de inicio -->
+    <div id="inicio" class="container">
+        <div class="header-content">
+            <div class="header-text">
+                <h1>¡Bienvenido al Cafetín UCV!</h1>
+                <p>El mejor lugar para compartir en la universidad, con increibles platillos y bebidas</p>
+                <button class="btn-1" onclick="mostrarProductos()">Ver Productos</button>
+                <button class="btn-2" onclick="mostrarHistorial()">Mi Historial</button>
+            </div>
+            <div class="header-img">
+                <img src="/assets/images/cafe.png" alt="Café">
+            </div>
+        </div>
+    </div>
+
+    <!-- por aquí lo de seleccionar los productos -->
+    <div id="productos" class="container" style="display: none;">
+        <h2 class="titulo-seccion"> Nuestro Menú</h2>
+
+        <!-- CATEGORÍAS -->
+        <div class="categorias">
+            <button class="categoria-btn activo" onclick="filtroCategoria('todos')">Todos</button>
+            <button class="categoria-btn" onclick="filtroCategoria('cafe')">Café</button>
+            <button class="categoria-btn" onclick="filtroCategoria('te')">Té</button>
+            <button class="categoria-btn" onclick="filtroCategoria('galletas')">Galletas</button>
+            <button class="categoria-btn" onclick="filtroCategoria('pastelitos')">Pastelitos</button>
+            <button class="categoria-btn" onclick="filtroCategoria('arepas')">Arepas</button>
+            <button class="categoria-btn" onclick="filtroCategoria('bebidas')">Bebidas</button>
+        </div>
+
+        <!-- los productos -->
+        <div class="productos-grid" id="productosContainer"></div>
+        
+        <div class="centrar">
+            <button class="load-more" onclick="cargarMas()">Cargar más</button>
+        </div>
+    </div>
+
+    <!-- tu historial -->
+    <div id="historial" class="container" style="display: none;">
+        <h2 class="titulo-seccion">📋 Historial de Compras</h2>
+        <div id="historialContainer" class="historial-grid"></div>
+    </div>
+
+    <!-- por aquí la información -->
+    <section class="info">
+        <div class="container">
+            <h2>Información</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <img src="/assets/images/f1.svg" alt="">
+                    <h3>Calidad</h3>
+                    <p>Productos frescos die de die</p>
+                </div>
+                <div class="info-card">
+                    <img src="/assets/images/f2.svg" alt="">
+                    <h3>Sabor</h3>
+                    <p>Recetas tradicionales full criollito</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- un clasic footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Cafetín Central UCV - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <!-- los java -->
+    <script src="/assets/JS/cliente.js"></script>
+</body>
+</html>

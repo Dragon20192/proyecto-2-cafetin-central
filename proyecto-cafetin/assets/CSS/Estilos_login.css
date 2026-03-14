@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+
+    
+}
+
+body{
+
+background-image: url(../images/fondo\ inicio\ de\ sesión.png);
+background-size: cover; 
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+align-items: center;
+}
+main{
+    width: 100%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.contenedor__todo{
+
+width: 100%;
+max-width: 800px;
+margin: auto;
+position: relative;
+margin: 150px 150px 150px 150px;
+
+}
+/*formularios*/
+.contenedor__login {
+    
+     width: 100%;
+     padding: 50px 55px 85px 55px;
+     
+    position: absolute;
+    border-radius: 20px;
+    left: 540px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    
+
+}
+.contenedor__login form{
+width: 100%;
+padding: 80px 20px;
+background: floralwhite;
+position: absolute;
+border-radius: 20px;
+
+}
+.contenedor__login form h2{
+
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(83, 83, 237)
+}
+.contenedor__login form input{
+
+width: 100%;
+margin-top: 20px;
+padding: 10px;
+border: none;
+background: rgba(216, 211, 196, 0.464);
+font-size: 16px;
+outline: none;
+}
+   .contenedor__login form button{
+
+    padding: 10px 40px;
+    margin-top: 40px;
+    border: none;
+    font: size 14px;
+    background: rgb(63, 63, 160);
+    color: white;
+    cursor: pointer;
+    outline: none;
+
+
+   }
+   .formulario__login {
+
+opacity: 1;
+display: block;
+
+
+
+   }
+ /* responsive desing*/
+ 
+@media screen and (max-width: 850px) {
+
+    main {
+        margin-top: 50px;
+
+        
+    }
+}
+/*formulario*/

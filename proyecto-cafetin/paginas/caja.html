@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetín Central - Punto de Venta</title>
+    <link rel="stylesheet" href="/assets/CSS/caja.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Cafetín Central - POS</h1>
+        <div class="user-info">Cajero: <strong>caja_01</strong></div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="seccion-productos">
+            <h2 class="titulo-seccion">Catálogo de Productos</h2>
+            
+            <div class="buscador-contenedor">
+                <input type="text" id="inputBusqueda" placeholder=" Buscar producto..." onkeyup="filtrarProductos()">
+            </div>
+
+            <div class="grid-productos" id="grid-productos">
+                <div class="card-producto" onclick="agregarAlPedido('Arepas', 2.00)">
+                    <div class="contenedor-img"><img src="/assets/images/arepas.png" alt="Arepas"></div>
+                    <span>Arepas</span>
+                    <small>$5.00</small>
+                </div>
+                <div class="card-producto" onclick="agregarAlPedido('Pastelitos', 1.50)">
+                    <div class="contenedor-img"><img src="/assets/images/pastelitos.png" alt="Pastelitos"></div>
+                    <span>Pastelitos</span>
+                    <small>$3.50</small>
+                </div>
+                <div class="card-producto" onclick="agregarAlPedido('Café', 1.00)">
+                    <div class="contenedor-img"><img src="/assets/images/cafe.png" alt="Café"></div>
+                    <span>Café</span>
+                    <small>$1.00</small>
+                </div>
+                <div class="card-producto" onclick="agregarAlPedido('Jugos', 1.30)">
+                    <div class="contenedor-img"><img src="/assets/images/descarga.png" alt="Jugos"></div>
+                    <span>Jugos</span>
+                    <small>$1.30</small>
+                </div>
+                <div class="card-producto" onclick="agregarAlPedido('Galletas', 0.75)">
+                    <div class="contenedor-img"><img src="/assets/images/descarga.png" alt="Galletas"></div>
+                    <span>Galletas</span>
+                    <small>$0.75</small>
+                </div>
+                <div class="card-producto" onclick="agregarAlPedido('Tortilla', 1.80)">
+                    <div class="contenedor-img"><img src="/assets/images/img-1.png" alt="Tortilla"></div>
+                    <span>Tortilla</span>
+                    <small>$1.80</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-recibo">
+            <div class="ticket">
+                <h2>Resumen de Venta</h2>
+                <div class="espacio-recibo">
+                    <ul id="lista-pedido"></ul>
+                </div>
+                <hr>
+                <div class="total-container">
+                    <span>TOTAL:</span>
+                    <span class="monto-total">$<span id="total-venta">0.00</span></span>
+                </div>
+                <button type="button" class="btn-primario" onclick="emitirRecibo()">EMITIR RECIBO</button>
+            </div>
+            
+            <nav class="nav-salir">
+                <a href="/paginas/Index_login.html" class="btn-salir">Cerrar Sesión</a>
+            </nav>
+        </section>
+    </main>
+
+    <script src="/assets/JS/caja.js"></script>
+</body>
+</html>
